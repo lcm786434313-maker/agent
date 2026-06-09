@@ -1,0 +1,14 @@
+ERROR in ./src/App.jsx
+Module not found: Error: Can't resolve '@openai/agents' in '/workspace/demo/src'
+
+npm ERR! code ERESOLVE
+npm ERR! ERESOLVE unable to resolve dependency tree
+npm ERR! While resolving: demo@0.1.0
+npm ERR! Found: react@19.0.0
+npm ERR! Could not resolve dependency:
+npm ERR! peer react@"^18.0.0" from some-ui-kit@2.3.1
+
+Environment:
+- Node.js 20
+- Vite
+- React

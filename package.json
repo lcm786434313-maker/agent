@@ -1,0 +1,28 @@
+{
+  "name": "tech-content-agent",
+  "version": "0.1.0",
+  "description": "Turn raw debug logs or GitHub README text into platform-native Chinese technical content for CSDN, Juejin, and Xiaohongshu.",
+  "type": "module",
+  "bin": {
+    "tech-content-agent": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "demo": "node ./src/cli.js --input ./examples/debug-log.txt --output ./examples/demo-output.md",
+    "test": "node --test"
+  },
+  "keywords": [
+    "agent",
+    "content-ops",
+    "prompt-workflow",
+    "technical-writing",
+    "csdn",
+    "juejin",
+    "xiaohongshu"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
